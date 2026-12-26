@@ -1,0 +1,91 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f3f4f6;
+  color: #111827;
+  font: 16px/1.5 system-ui, sans-serif;
+}
+
+main {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+h1 {
+  margin: 0 0 16px;
+}
+
+label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+
+/* 16px text stops iPhones from zooming in on tap. */
+textarea {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #6b7280;
+  border-radius: 8px;
+  background: #fff;
+  color: inherit;
+  font: inherit;
+  resize: vertical;
+}
+
+button {
+  width: 100%;
+  min-height: 48px;
+  margin-top: 12px;
+  border: 0;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+textarea:focus-visible,
+button:focus-visible {
+  outline: 3px solid #1e3a8a;
+  outline-offset: 2px;
+}
+
+.message {
+  margin: 0 0 16px;
+  padding: 12px;
+  border-radius: 8px;
+  background: #fef3c7;
+  color: #78350f;
+}
+
+.error {
+  margin: 12px 0 0;
+  background: #fee2e2;
+  color: #7f1d1d;
+}
+
+ul {
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  margin-bottom: 12px;
+  padding: 12px;
+  border-radius: 8px;
+  background: #fff;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
